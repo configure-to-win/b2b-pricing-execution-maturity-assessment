@@ -1,16 +1,15 @@
 # B2B Pricing Execution Maturity Assessment
 
-A free, vendor-neutral Excel workbook for assessing six dimensions of pricing execution maturity in B2B quoting and identifying practical improvement priorities.
+Use this free, vendor-neutral Excel workbook to assess how consistently your team applies pricing data and policy when preparing B2B quotes.
 
-The assessment is a focused module of the Configure to WIN Quote Performance Scan. It produces a dimension-level pricing execution profile; it does not calculate an overall maturity score, provide an industry benchmark or recommend a product or vendor.
+Rate 12 statements across six pricing execution dimensions. Compare current and target states by dimension, identify gaps and assign owners to improvement actions.
 
 ## Get the assessment
 
-- [Download the latest versioned release](https://github.com/configure-to-win/b2b-pricing-execution-maturity-assessment/releases/latest)
-- [Open the Excel workbook](template/b2b-pricing-execution-maturity-assessment.xlsx)
-- [View the assessment and methodology](https://configure.win/resources/pricing-maturity-assessment)
-- [Complete the full Quote Performance Scan](https://configure.win/quote-performance-scan)
-- [Review the shareable maturity matrix](preview/pricing-execution-maturity-matrix.pdf)
+- [Download the B2B Pricing Execution Maturity Assessment for Excel](https://github.com/configure-to-win/b2b-pricing-execution-maturity-assessment/releases/latest)
+- [Preview the Excel pricing maturity workbook on GitHub](template/b2b-pricing-execution-maturity-assessment.xlsx)
+- [View the six-dimension pricing maturity matrix (PDF)](preview/pricing-execution-maturity-matrix.pdf)
+- [Read the B2B Pricing Maturity Assessment guide](https://configure.win/resources/pricing-maturity-assessment)
 
 ## What the workbook assesses
 
@@ -88,9 +87,21 @@ The workbook deliberately does **not** produce:
 4. Review the six dimension results and the two first improvement priorities.
 5. Add evidence and assign improvement actions, owners and target dates.
 6. Use the **Maturity matrix** to discuss what a realistic next level means for each dimension.
-7. Complete the full Quote Performance Scan to assess how pricing interacts with quote creation, accuracy, cycle time, approvals, release and commercial visibility.
+7. [Take the Quote Performance Scan](https://configure.win/quote-performance-scan) to review how pricing interacts with quote creation, accuracy, cycle time, approvals, release and commercial visibility.
 
 Detailed instructions are available in the [Workbook guide](docs/workbook-guide.md).
+
+## Put pricing improvements into practice
+
+Use the Improvement priorities worksheet to choose the next control, assign an owner and define what evidence will show that the change is working.
+
+If you are evaluating Configure to WIN, use the relevant product page to see how each control can be configured:
+
+- **Customer-specific and contracted pricing.** See how to [use contracted prices in quote calculations](https://configure.win/contracted-pricing-cpq) and compare proposed prices with the applicable customer agreement.
+- **Pricing data foundation.** See how [price list management for B2B quotes](https://configure.win/price-list-management-software) supplies the list, cost and floor prices used in quote calculations.
+- **Calculations and deal economics.** Build [custom pricing calculations](https://configure.win/custom-cpq-pricing-calculations) from your own prices, costs, discounts and rebate inputs.
+- **Price execution.** Use [configurable quote validation rules](https://configure.win/configurable-cpq-quote-validation-rules) to check proposed prices and calculated results against your policy.
+- **Exception and approval governance.** Use [configurable quote approval rules](https://configure.win/configurable-cpq-quote-approval-rules) to define when an exception requires review and which group should decide.
 
 ## Repository contents
 
@@ -124,6 +135,12 @@ Review [Limitations](docs/limitations.md) before using the output in an investme
 Current release: **1.0.0**.
 
 See [CHANGELOG.md](CHANGELOG.md) for release history.
+
+## About Configure to WIN
+
+[Configure to WIN](https://configure.win/) provides configurable CPQ for B2B teams with complex pricing calculations and approval requirements.
+
+Explore [configurable CPQ for complex B2B pricing](https://configure.win/custom-cpq-software-for-complex-pricing) to see how your own calculation models can drive quote validation and approval rules.
 
 ## License
 
