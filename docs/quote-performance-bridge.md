@@ -19,4 +19,4 @@ The relationships below explain why a pricing weakness can affect broader quote 
 
 The pricing workbook does not calculate or predict a Quote Performance Score. A dimension level cannot be converted directly into a result for the online scan.
 
-Your pricing maturity profile shows where pricing execution needs attention. Complete the [Quote Performance Scan](https://configure.win/quote-performance-scan) to benchmark how pricing, quote creation, accuracy, cycle time, approvals and commercial visibility work together across the complete quote process.
+Your pricing maturity profile shows where pricing execution needs attention. Use your pricing maturity profile to identify where pricing execution needs attention. [Take the Quote Performance Scan](https://configure.win/quote-performance-scan) to review the broader quote process, including quote creation, accuracy, cycle time, approvals and commercial visibility.
