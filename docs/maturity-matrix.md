@@ -1,3 +1,5 @@
+[Back to README](../README.md) · [Open the Excel workbook](../template/b2b-pricing-execution-maturity-assessment.xlsx) · [Read the B2B Pricing Maturity Assessment guide](https://configuretowin.com/resources/pricing-maturity-assessment)
+
 # Pricing execution maturity matrix
 
 Use this matrix to discuss how each pricing practice operates today and what a realistic next control could look like. The levels are descriptions, not universal targets.
