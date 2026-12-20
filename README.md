@@ -8,7 +8,6 @@ Rate 12 statements across six pricing execution dimensions. Compare current and 
 
 - [Download the B2B Pricing Execution Maturity Assessment for Excel](https://github.com/configure-to-win/b2b-pricing-execution-maturity-assessment/releases/latest)
 - [Preview the Excel pricing maturity workbook on GitHub](template/b2b-pricing-execution-maturity-assessment.xlsx)
-- [View the six-dimension pricing maturity matrix (PDF)](preview/pricing-execution-maturity-matrix.pdf)
 - [Read the B2B Pricing Maturity Assessment guide](https://configuretowin.com/resources/pricing-maturity-assessment)
 
 ## What the workbook assesses
