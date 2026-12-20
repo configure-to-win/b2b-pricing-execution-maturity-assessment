@@ -1,3 +1,5 @@
+[Back to README](../README.md) · [Open the Excel workbook](../template/b2b-pricing-execution-maturity-assessment.xlsx) · [Read the B2B Pricing Maturity Assessment guide](https://configuretowin.com/resources/pricing-maturity-assessment)
+
 # Workbook guide
 
 ## Before you begin
