@@ -30,7 +30,7 @@ License and indicate whether changes were made.
 The following attribution is preferred:
 
 > B2B Pricing Execution Maturity Assessment by Configure to WIN  
-> https://configure.win/resources/pricing-maturity-assessment  
+> https://configuretowin.com/resources/pricing-maturity-assessment  
 > Licensed under CC BY 4.0.
 
 This preferred format is provided for convenience. Attribution may be provided
