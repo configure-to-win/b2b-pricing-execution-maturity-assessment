@@ -101,4 +101,4 @@ By contributing, you agree that your original contribution may be distributed un
 
 The official online resource is:
 
-https://configure.win/resources/pricing-maturity-assessment
+https://configuretowin.com/resources/pricing-maturity-assessment
