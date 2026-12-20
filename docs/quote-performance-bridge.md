@@ -1,3 +1,5 @@
+[Back to README](../README.md) · [Open the Excel workbook](../template/b2b-pricing-execution-maturity-assessment.xlsx) · [Read the B2B Pricing Maturity Assessment guide](https://configuretowin.com/resources/pricing-maturity-assessment)
+
 # Quote Performance bridge
 
 ## Purpose
@@ -19,4 +21,4 @@ The relationships below explain why a pricing weakness can affect broader quote 
 
 The pricing workbook does not calculate or predict a Quote Performance Score. A dimension level cannot be converted directly into a result for the online scan.
 
-Your pricing maturity profile shows where pricing execution needs attention. Use your pricing maturity profile to identify where pricing execution needs attention. [Take the Quote Performance Scan](https://configure.win/quote-performance-scan) to review the broader quote process, including quote creation, accuracy, cycle time, approvals and commercial visibility.
+Your pricing maturity profile shows where pricing execution needs attention. Use your pricing maturity profile to identify where pricing execution needs attention. [Take the Quote Performance Scan](https://configuretowin.com/quote-performance-scan) to review the broader quote process, including quote creation, accuracy, cycle time, approvals and commercial visibility.
